@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix NR 33 ConfinApp - Caracterização de Espaços Confinados",
+  "description": "Aplicativo mobile-first para levantamento, caracterização técnica, croqui digital, bloqueio LOTO e emissão de laudo/relatório de Espaços Confinados em conformidade com a NR 33.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
